@@ -1,5 +1,4 @@
 public class Account {
-    public static String getAccountBalance;
     private String accountNo;
     private Integer accountBalance;
     private AccountStatus accountStatus;
