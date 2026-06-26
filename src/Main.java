@@ -40,7 +40,7 @@ public class Main {
 if (!storedUser.isValidDetails()){
     System.out.println("please correct the above details");
     return;
-}
+}else{
 
         System.out.println("welcome"+storedUser.getFirstName() +"  " +storedUser.getLastName());
 
@@ -65,6 +65,7 @@ if (!storedUser.isValidDetails()){
 
 
                 }
+            }
 
 
 
